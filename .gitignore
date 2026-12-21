@@ -56,7 +56,46 @@ ehthumbs.db
 .Spotlight-V100
 .Trashes
 
-# Lock files (uncomment the one you DON'T use)
-package-lock.json
+# Lock files: package-lock.json is the tracked lockfile
+bun.lockb
 # yarn.lock
 # pnpm-lock.yaml
+
+# --- repo hygiene ---
+node_modules/
+.next/
+dist/
+build/
+.vercel
+.env
+.env*.local
+.env.production
+!.env.example
+*.tsbuildinfo
+.DS_Store
+__pycache__/
+venv/
+.venv/
+*.log
+
+# Local notes / AI-agent files (kept locally, not tracked)
+AGENTS.md
+GEMINI.md
+.agents/
+.cursor/
+.windsurf/
+memory/
+*_SUMMARY.md
+*_FIX*.md
+*_COMPLETE*.md
+*_CHECKLIST.md
+*_UPDATE.md
+*_IMPLEMENTATION.md
+GITHUB_SETUP*.md
+GETTING_STARTED.md
+QUICKSTART.md
+SETUP*.md
+DEPLOY.md
+DEPLOYMENT*.md
+test_result*.md
+dev_output.txt
