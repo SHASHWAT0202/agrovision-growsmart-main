@@ -80,8 +80,10 @@ venv/
 
 # Local notes / AI-agent files (kept locally, not tracked)
 AGENTS.md
+C?AUDE.md
 GEMINI.md
 .agents/
+.c?aude/
 .cursor/
 .windsurf/
 memory/
