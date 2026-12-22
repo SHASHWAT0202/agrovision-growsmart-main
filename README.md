@@ -1,34 +1,34 @@
 <div align="center">
 
-# 🌾 AgroVision - Smart Farming Platform
+# AgroVision - Smart Farming Platform
 
 ### *AI-assisted tools for Indian farmers in one web app*
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-[🚀 Live Demo](https://agrovisioncm.vercel.app) • [🌱 Plant Identifier](https://chatagrovision.vercel.app/) • [🐛 Report Bug](https://github.com/SHASHWAT0202/agrovision-growsmart-main/issues)
+[Live Demo](https://agrovisioncm.vercel.app) • [Plant Identifier](https://chatagrovision.vercel.app/) • [Report Bug](https://github.com/SHASHWAT0202/agrovision-growsmart-main/issues)
 
 </div>
 
 ---
 
-## ✨ Features
+## Features
 
 <table>
 <tr>
 <td width="50%">
 
-### 🤖 **AgriBot AI Assistant**
+### AgriBot AI Assistant
 - Farming chatbot page (`/agrobot.html`) backed by a hosted AgriBot API
 - Answers crop, soil, pest and weather questions in plain language
 
 </td>
 <td width="50%">
 
-### 🌱 **Soil & Crop Recommendations**
+### Soil & Crop Recommendations
 - Links to the Smart Soil AI analyser, which recommends crops for a location
 
 </td>
@@ -36,13 +36,13 @@
 <tr>
 <td width="50%">
 
-### 📸 **Plant Identification**
+### Plant Identification
 - Opens the AgroVision plant identifier (image-based plant recognition)
 
 </td>
 <td width="50%">
 
-### 📅 **Farmer's Calendar**
+### Farmer's Calendar
 - Region-based (North / South / East / West India) monthly crop schedules
 - Crop details, seasonal tips and weather advisories from a curated dataset
 
@@ -51,14 +51,14 @@
 <tr>
 <td width="50%">
 
-### 🗺️ **Farm Map**
+### Farm Map
 - Google Maps with satellite view and "find me" geolocation
 - Example field/sensor markers showing how soil readings would be displayed
 
 </td>
 <td width="50%">
 
-### 🛒 **Agri Marketplace**
+### Agri Marketplace
 - Seeds, fertilisers and equipment catalogue with a cart
 - Razorpay checkout (test mode)
 
@@ -67,14 +67,14 @@
 <tr>
 <td width="50%">
 
-### 🌤️ **Weather Panel**
+### Weather Panel
 - 7-day forecast UI based on the user's location
 - Currently uses generated sample data; the backend weather endpoint is stubbed in `src/config/api.ts`
 
 </td>
 <td width="50%">
 
-### 🌓 **Polished UI**
+### Polished UI
 - Responsive layout, light/dark theme, Framer Motion animations, shadcn/ui components
 
 </td>
@@ -83,7 +83,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Area | Tools |
 |------|-------|
@@ -96,7 +96,7 @@
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Node.js 20.19+ (or 22.12+) and npm
@@ -128,7 +128,7 @@ npm run preview
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 agrovision-growsmart-main/
@@ -147,7 +147,7 @@ agrovision-growsmart-main/
 
 ---
 
-## 🔗 Related services
+## Related services
 
 AgroVision's AI features run as separate services:
 
@@ -159,7 +159,7 @@ AgroVision's AI features run as separate services:
 
 <div align="center">
 
-### 🌾 Built with ❤️ for sustainable farming
+### Built with for sustainable farming
 
 **Built by [Shashwat Ranjan](https://github.com/SHASHWAT0202)**
 
